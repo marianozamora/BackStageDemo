@@ -1,0 +1,18 @@
+{
+	// Dev Container configuration for BackStageDemo
+
+	"name": "BackStageDemo Dev Container",
+	"image": "mcr.microsoft.com/devcontainers/universal:2.0",
+	"features": {},
+	"postCreateCommand": "npm install",
+	"customizations": {
+		"vscode": {
+			"extensions": ["dbaeumer.vscode-eslint", "esbenp.prettier-vscode"]
+		}
+	},
+	"mounts": [
+		"source=${localWorkspaceFolder}/.env,target=/workspace/.env,type=bind,consistency=cached"
+	],
+	"forwardPorts": [3000],
+	"remoteUser": "vscode"
+}
